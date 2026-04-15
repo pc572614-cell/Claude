@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ollama-claude"
+version = "0.1.0"
+description = "Launch a Claude-like interactive chat session backed by a local ollama model"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+keywords = ["ollama", "claude", "gemma", "llm", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+ollama-claude = "ollama_claude.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ollama_claude*"]
