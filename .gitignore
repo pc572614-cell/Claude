@@ -2,3 +2,6 @@ node_modules/
 dist/
 .env
 *.js.map
+data/*.db
+data/*.db-wal
+data/*.db-shm
