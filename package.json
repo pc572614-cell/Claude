@@ -1,25 +1,38 @@
 {
-  "name": "claude-ai-agent",
+  "name": "hollywood-epos",
   "version": "1.0.0",
-  "description": "TypeScript AI agent with tool-use, multi-turn memory, sub-agent orchestration, and research capabilities",
+  "description": "Hollywood Fancy Dress — Full EPOS & Stock Management System",
   "type": "module",
-  "main": "dist/index.js",
+  "main": "dist/epos-main.js",
   "scripts": {
     "build": "tsc",
-    "start": "node dist/index.js",
-    "dev": "tsx watch src/index.ts",
-    "dev:once": "tsx src/index.ts",
+    "start": "node dist/epos-main.js",
+    "dev": "tsx watch src/epos-main.ts",
+    "dev:once": "tsx src/epos-main.ts",
+    "agent": "tsx src/index.ts",
     "typecheck": "tsc --noEmit",
     "clean": "rm -rf dist"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.39.0",
     "@tavily/core": "^0.7.2",
-    "axios": "^1.7.0",
-    "dotenv": "^16.4.0"
+    "axios": "^1.9.0",
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^9.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.0",
+    "express": "^4.19.0",
+    "jsonwebtoken": "^9.0.2",
+    "uuid": "^9.0.1"
   },
   "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/jsonwebtoken": "^9.0.6",
     "@types/node": "^22.0.0",
+    "@types/uuid": "^9.0.8",
     "tsx": "^4.19.0",
     "typescript": "^5.8.0"
   },
